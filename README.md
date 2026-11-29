@@ -27,17 +27,24 @@ Running the raw web files of Edge Surf directly via the `file://` protocol trigg
 
 ## Screenshots
 
-### Gameplay & Native Container
+### Windows Setup Wizard
 
-| Surf Classic (2021) — Fullscreen | Surf v133 (Modern) — Windowed Mode (`1280x720`) |
+| Official Inno Setup Installer |
+| :---: |
+| ![Setup Wizard](docs/setup-wizard.png) |
+
+### Surf 2 (v133 Modern Edition)
+
+| Windowed Mode (`1280x720`) | Borderless Fullscreen (`Alt + Enter`) |
 | :---: | :---: |
-| ![Surf Classic](docs/classic-gameplay.png) | ![Surf Modern](docs/modern-windowed.png) |
+| ![Surf 2 Windowed](docs/surf2-windowed.png) | ![Surf 2 Fullscreen](docs/surf2-fullscreen.png) |
 
-### Setup Wizard & OS Integration
+### Surf Classic (2021 Edition)
 
-| Inno Setup Installer | Windows Apps Registration |
+| Windowed Mode (`1280x720`) | Borderless Fullscreen (`Alt + Enter`) |
 | :---: | :---: |
-| ![Setup Wizard](docs/setup-wizard.png) | ![Windows Apps](docs/windows-apps.png) |
+| ![Surf Classic Windowed](docs/classic-windowed.png) | ![Surf Classic Fullscreen](docs/classic-fullscreen.png) |
+
 
 
 ---

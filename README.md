@@ -25,6 +25,23 @@ Running the raw web files of Edge Surf directly via the `file://` protocol trigg
 
 ---
 
+## Screenshots
+
+### Gameplay & Native Container
+
+| Surf Classic (2021) — Fullscreen | Surf v133 (Modern) — Windowed Mode (`1280x720`) |
+| :---: | :---: |
+| ![Surf Classic](docs/classic-gameplay.png) | ![Surf Modern](docs/modern-windowed.png) |
+
+### Setup Wizard & OS Integration
+
+| Inno Setup Installer | Windows Apps Registration |
+| :---: | :---: |
+| ![Setup Wizard](docs/setup-wizard.png) | ![Windows Apps](docs/windows-apps.png) |
+
+
+---
+
 ## Included Editions
 
 This repository maintains two distinct releases of the game:

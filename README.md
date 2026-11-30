@@ -55,8 +55,8 @@ This repository maintains two distinct releases of the game:
 
 | Edition | Description | Architecture Notes |
 | :--- | :--- | :--- |
-| **Surf Classic (2021)** | The original release featuring classic mechanics, assets, and retro UI. | Direct DOM rendering (`index.html`). |
-| **Surf 2 (Modern Edition)** | The updated release featuring *Time Trial* and *Zig Zag* modes, character selection, achievements, and adaptive dark mode. | Nested `iframe` architecture (`surf-iframe.html`). |
+| **Surf (2021 Version)** | The original release featuring classic mechanics, assets, and retro UI. | Direct DOM rendering (`index.html`). |
+| **Surf 2 (v133)** | The updated release featuring *Time Trial* and *Zig Zag* modes, character selection, achievements, and it's a modern version of the game(2025). | Nested `iframe` architecture (`surf-iframe.html`). |
 
 ---
 
